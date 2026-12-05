@@ -1,0 +1,14 @@
+build/
+__pycache__/
+*.pyc
+*.bin
+*.exe
+*.dll
+*.cab
+*.frg
+*.zip
+*.log
+local/
+firmware/
+private/
+.env
