@@ -1,5 +1,7 @@
 # UConnectSpeedWarn
 
+> **Release-only public repository.** Active development has moved to a private workspace. The existing source is an archived early development snapshot, not a stable installable release. Future public updates will be reviewed releases only. No proprietary firmware or private research artifacts will be published.
+
 **Open-source offline speed-limit and road-alert assistant for Continental VP2 5-inch Uconnect.**
 
 Независимый проект для штатных мультимедийных систем Fiat/Alfa Romeo с Continental VP2 и Windows CE. Не замена прошивки и не навигатор с картами. Основное приложение, камеры, дорожные ограничения и настройки должны жить на магнитоле. Смартфон не обязателен; готовый NMEA GPS-сервер на iPhone — один из опциональных источников координат, если транспорт окажется совместимым.
